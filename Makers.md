@@ -99,6 +99,10 @@ JSX:
 
 - [jsxhint](https://github.com/STRML/JSXHint)
 
+Julia:
+
+- [Lint.jl](https://github.com/tonyhffong/Lint.jl)
+
 Lua:
 
 - luac
