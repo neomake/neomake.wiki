@@ -183,6 +183,10 @@ Slim:
 
 - [slim-lint](https://github.com/sds/slim-lint)
 
+Spec:
+
+- [rpmlint](https://github.com/rpm-software-management/rpmlint)
+
 Standard ML:
 
 - smlnj
