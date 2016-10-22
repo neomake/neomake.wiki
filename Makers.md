@@ -212,6 +212,10 @@ TypeScript:
 
 - tsc
 
+Verilog:
+
+- iverilog
+
 VHDL:
 
 - [GHDL](https://github.com/tgingold/ghdl)
