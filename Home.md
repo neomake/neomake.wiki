@@ -1,1 +1,1 @@
-Welcome to the neomake wiki!
+Welcome to the Neomake wiki!
