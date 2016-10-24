@@ -4,6 +4,10 @@ This list may be out of date, look at
 [autoload/neomake/makers](https://github.com/neomake/neomake/tree/master/autoload/neomake/makers)
 for all supported makers.
 
+API Blueprint:
+
+- [drafter](https://github.com/apiaryio/drafter)
+
 Applescript:
 
 - osacompile
