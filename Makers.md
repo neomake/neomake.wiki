@@ -88,10 +88,11 @@ Java:
 JavaScript / ECMAScript:
 
 - [eslint](http://eslint.org/)
-- flow
+- [eslint_d](https://github.com/mantoni/eslint_d.js)
+- [flow](https://github.com/facebook/flow)
 - [jscs](http://jscs.info/)
-- jshint
-- jsxhint
+- [jshint](https://github.com/jshint/jshint)
+- [jsxhint](https://github.com/STRML/JSXHint)
 - [standard](http://standardjs.com/)
 - [xo](https://github.com/sindresorhus/xo)
 
