@@ -113,6 +113,9 @@ Lua:
 - luac
 - [luacheck](https://github.com/mpeterv/luacheck)
 
+Mail:
+- [proselint](https://github.com/amperser/proselint)
+
 Markdown:
 
 - [markdownlint](https://github.com/igorshubovych/markdownlint-cli)
