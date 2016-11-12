@@ -121,6 +121,7 @@ Markdown:
 - [markdownlint](https://github.com/igorshubovych/markdownlint-cli)
 - [mdl](https://github.com/mivok/markdownlint)
 - [proselint](http://proselint.com)
+- [write-good](https://github.com/btford/write-good)
 
 nix:
 
