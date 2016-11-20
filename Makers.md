@@ -216,6 +216,7 @@ Tex/Latex:
 
 - chktex
 - lacheck
+- [proselint](http://proselint.com)
 
 TypeScript:
 
