@@ -4,6 +4,9 @@ This list may be out of date, look at
 [autoload/neomake/makers](https://github.com/neomake/neomake/tree/master/autoload/neomake/makers)
 for all supported makers.
 
+Ansible:
+- [ansible-lint](https://github.com/willthames/ansible-lint), `:set ft=ansible` or use a [plugin to detect ansible filetype](https://github.com/chase/vim-ansible-yaml)
+
 API Blueprint:
 
 - [drafter](https://github.com/apiaryio/drafter)
