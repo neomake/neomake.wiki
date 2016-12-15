@@ -96,6 +96,7 @@ JavaScript / ECMAScript:
 - [jscs](http://jscs.info/)
 - [jshint](https://github.com/jshint/jshint)
 - [jsxhint](https://github.com/STRML/JSXHint)
+- [semistandard](https://github.com/Flet/semistandard)
 - [standard](http://standardjs.com/)
 - [xo](https://github.com/sindresorhus/xo)
 
@@ -250,6 +251,13 @@ Vimscript:
 
   Where `/vimlint` is where you cloned/extracted
   [vimlint](https://github.com/syngan/vim-vimlint).
+
+Vue:
+
+- [eslint](http://eslint.org/)
+- [eslint_d](https://github.com/mantoni/eslint_d.js)
+- [semistandard](https://github.com/Flet/semistandard)
+- [standard](http://standardjs.com/)
 
 YAML:
 
