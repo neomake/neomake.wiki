@@ -87,6 +87,7 @@ Stack projects are supported.
 Java:
 
 - javac
+- gradle
 
 JavaScript / ECMAScript:
 
