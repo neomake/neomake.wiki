@@ -84,6 +84,10 @@ Haskell:
 
 Stack projects are supported.
 
+Idris:
+
+- idris
+
 Java:
 
 - javac
