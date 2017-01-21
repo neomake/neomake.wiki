@@ -42,7 +42,7 @@ Coffeescript:
 
 CSS:
 
-- csslint
+- [csslint](https://github.com/CSSLint/csslint)
 - [stylelint](http://stylelint.io/)
 
 D:
