@@ -70,6 +70,7 @@ Fortran
 
 Go:
 
+- [errcheck](https://github.com/kisielk/errcheck) (not enabled by default)
 - go
 - golint
 - go vet
