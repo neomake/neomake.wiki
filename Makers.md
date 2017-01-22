@@ -118,6 +118,10 @@ Julia:
 
 - [Lint.jl](https://github.com/tonyhffong/Lint.jl)
 
+Lex:
+
+- flex
+
 Lua:
 
 - luac
@@ -264,6 +268,10 @@ Vue:
 - [eslint_d](https://github.com/mantoni/eslint_d.js)
 - [semistandard](https://github.com/Flet/semistandard)
 - [standard](http://standardjs.com/)
+
+Yacc:
+
+- bison
 
 YAML:
 
