@@ -40,6 +40,11 @@ Coffeescript:
 
 - [coffeelint](http://www.coffeelint.org/)
 
+C#:
+- MSC
+- [MSBuild](https://github.com/Microsoft/msbuild) (not enabled by default)  
+    - This maker require the msbuild(executable) to be added in PATH environment variable.
+
 CSS:
 
 - [csslint](https://github.com/CSSLint/csslint)
