@@ -15,6 +15,11 @@ Applescript:
 
 - osacompile
 
+Asciidoc:
+
+- [asciidoc](http://www.methods.co.nz/asciidoc/)
+- [asciidoctor](http://asciidoctor.org/) (not enabled by default)
+
 C:
 
 - clang
