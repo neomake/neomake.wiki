@@ -65,6 +65,10 @@ Elixir:
 - dogma (not enabled by default)
 - elixirc
 
+Elm:
+
+- [elm-make](https://github.com/elm-lang/elm-make)
+
 Erlang:
 
 - erlc
