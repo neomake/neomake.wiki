@@ -198,9 +198,7 @@ Rust:
 
 - rustc
 - [cargo](https://github.com/rust-lang/cargo)
-    - This maker should be run
-      explicitly using the command `:Neomake! cargo` since it is used to compile
-      projects and install Rust dependencies.
+    - This maker will by default invoke `cargo-check` command. You can configure the exact command, along with its args via the `g:neomake_rust_cargo_command` and `b:neomake_rust_cargo_command` lists (e.g. to check everything, including test modules, put `let g:neomake_rust_cargo_command = ['test', '--no-run']` in your .vimrc file).
 - [clippy](https://github.com/Manishearth/rust-clippy)
     - This maker should be
       run explicitly using the command `:Neomake! clippy`. It needs a nightly
