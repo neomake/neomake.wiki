@@ -37,6 +37,11 @@ CFEngine 3:
 
 - cf-promises
 
+Chef (superset of Ruby):
+
+- [foodcritic](http://www.foodcritic.io/)
+- plus all Ruby makers
+
 CUDA:
 
 - nvcc
