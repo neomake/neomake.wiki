@@ -89,7 +89,7 @@ Fortran
 
 Go:
 
-- [errcheck](https://github.com/kisielk/errcheck) (not enabled by default)
+- [gometalinter](https://github.com/alecthomas/gometalinter)
 - go
 - golint
 - go vet
