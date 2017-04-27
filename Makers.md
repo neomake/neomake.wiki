@@ -253,7 +253,9 @@ Tex/Latex:
 
 - chktex
 - lacheck
+- [rubber](https://launchpad.net/rubber)
 - [proselint](http://proselint.com)
+- [pdflatex](https://www.tug.org/applications/pdftex/)
 
 TypeScript:
 
