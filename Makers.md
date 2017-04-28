@@ -255,7 +255,10 @@ Tex/Latex:
 - lacheck
 - [rubber](https://launchpad.net/rubber)
 - [proselint](http://proselint.com)
-- [pdflatex](https://www.tug.org/applications/pdftex/)
+- [pdflatex](https://www.tug.org/applications/pdftex/) (not enabled by default)
+
+  You probably want to configure `-output-directory` when using it
+  ([discussion](https://github.com/neomake/neomake/pull/1236#issuecomment-297984204)).
 
 TypeScript:
 
