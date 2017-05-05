@@ -179,6 +179,10 @@ Puppet:
 - puppet
 - [puppet-lint](http://puppet-lint.com/)
 
+PureScript:
+
+- [pulp](https://github.com/bodil/pulp/)
+
 Python:
 
 - pep8
