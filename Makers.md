@@ -26,12 +26,14 @@ C:
 - gcc
 - clang-tidy
 - checkpatch
+- [cppcheck](http://cppcheck.sourceforge.net/)
 
 C++:
 
 - clang++
 - g++
 - clang-tidy
+- [cppcheck](http://cppcheck.sourceforge.net/)
 
 CFEngine 3:
 
