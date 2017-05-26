@@ -164,6 +164,10 @@ Markdown:
 - [proselint](http://proselint.com)
 - [write-good](https://github.com/btford/write-good)
 
+Matlab:
+
+- mlint
+
 nix:
 
 - nix-instantiate
