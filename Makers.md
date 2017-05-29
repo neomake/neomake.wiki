@@ -34,6 +34,7 @@ C++:
 - g++
 - clang-tidy
 - [cppcheck](http://cppcheck.sourceforge.net/)
+- [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 
 CFEngine 3:
 
