@@ -43,6 +43,7 @@ CFEngine 3:
 Chef (superset of Ruby):
 
 - [foodcritic](http://www.foodcritic.io/)
+- [cookstyle](https://docs.chef.io/cookstyle.html)
 - plus all Ruby makers
 
 CUDA:
