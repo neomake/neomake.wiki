@@ -174,6 +174,12 @@ nix:
 
 - nix-instantiate
 
+Objective-C:
+
+- clang
+- gcc
+- clang-tidy
+
 Perl:
 
 - perlcritic
