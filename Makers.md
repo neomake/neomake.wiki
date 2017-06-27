@@ -245,6 +245,10 @@ scss:
 - [sass-lint](https://github.com/sasstools/sass-lint) node.js-based linter
 - [scss-lint](https://github.com/brigade/scss-lint) ruby gem-based linter
 
+Serpent:
+
+- [serplint](https://github.com/beaugunderson/serplint)
+
 sh / Bash (Shell):
 
 - dash (not enabled by default)
