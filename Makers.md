@@ -116,6 +116,9 @@ Java:
 
 - javac
 - gradle
+- mvn
+- sbt
+  - Consider adding `au BufWritePost *.java Neomake! sbt` to your (global or project-specific) `.vimrc`.
 
 JavaScript / ECMAScript:
 
@@ -239,6 +242,8 @@ Scala:
 
 - scalac
 - scalastyle
+- sbt
+  - Consider adding `au BufWritePost *.scala Neomake! sbt` to your (global or project-specific) `.vimrc`.
 
 scss:
 
