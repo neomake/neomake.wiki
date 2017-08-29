@@ -219,6 +219,14 @@ Python:
 - [mypy](http://mypy-lang.org/) [not enabled by default]
 - [py3kwarn](https://github.com/liamcurry/py3kwarn) [not enabled by default]
 
+reStructuredText (RST, ReST, reST):
+
+Superset of `Text`.
+
+- sphinx-build (enabled by default if `conf.py` is found)
+- rstlint
+- rstcheck
+
 Ruby:
 
 - mri
@@ -294,6 +302,11 @@ Tex/Latex:
 
   You probably want to configure `-output-directory` when using it
   ([discussion](https://github.com/neomake/neomake/pull/1236#issuecomment-297984204)).
+
+Text:
+
+- proselint
+- writegood
 
 TypeScript:
 
