@@ -108,6 +108,12 @@ Haskell:
 
 Stack projects are supported.
 
+Help (Vim help files):
+
+- proselint (not enabled by default)
+- vimhelplint (needs manual installation, see contrib/vimhelplint)
+- writegood
+
 Idris:
 
 - idris
@@ -305,8 +311,8 @@ Tex/Latex:
 
 Text:
 
-- proselint
-- writegood
+- proselint (not enabled by default)
+- writegood (not enabled by default)
 
 TypeScript:
 
