@@ -20,6 +20,11 @@ Asciidoc:
 - [asciidoc](http://www.methods.co.nz/asciidoc/)
 - [asciidoctor](http://asciidoctor.org/) (not enabled by default)
 
+Bib:
+
+- [bibtex](https://ctan.org/pkg/bibtex) (not enabled by default)
+    - Requires a .aux file of the same name as the .bib file to exist in the same directory.
+
 C:
 
 - clang
