@@ -319,6 +319,10 @@ Text:
 - proselint (not enabled by default)
 - writegood (not enabled by default)
 
+TOML:
+
+- [tomlcheck](https://github.com/vmchale/tomlcheck)
+
 TypeScript:
 
 - tsc
