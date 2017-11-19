@@ -243,6 +243,8 @@ Ruby:
 - mri
 - jruby
 - [rubocop](http://batsov.com/rubocop/)
+- rubocop_rails
+    - RuboCop with additional Rails-specific linters enabled
 - reek
 - rubylint
 
