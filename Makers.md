@@ -289,6 +289,11 @@ Spec:
 
 - [rpmlint](https://github.com/rpm-software-management/rpmlint)
 
+Solidity:
+
+- [Solhint](https://github.com/protofire/solhint)
+- [solium](https://github.com/duaraghav8/Solium)
+
 Standard ML:
 
 - smlnj
