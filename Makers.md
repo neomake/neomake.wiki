@@ -184,6 +184,10 @@ Matlab:
 
 - mlint
 
+Nim:
+
+- nim
+
 nix:
 
 - nix-instantiate
