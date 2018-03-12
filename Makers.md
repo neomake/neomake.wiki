@@ -310,6 +310,11 @@ SQL:
 
 - [sqlint](https://github.com/purcell/sqlint)
 
+Swift:
+
+- [swiftc](https://github.com/apple/swift)
+- [swiftpm](https://github.com/apple/swift-package-manager)
+
 TCL:
 
 - Nagelfar
