@@ -17,8 +17,8 @@ Applescript:
 
 Asciidoc:
 
-- [asciidoc](http://www.methods.co.nz/asciidoc/)
-- [asciidoctor](http://asciidoctor.org/) (not enabled by default)
+- [asciidoc](http://www.methods.co.nz/asciidoc/) (not enabled by default)
+- [asciidoctor](http://asciidoctor.org/)
 
 Bib:
 
