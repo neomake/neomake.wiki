@@ -73,6 +73,10 @@ D:
 
 - [dmd](https://dlang.org/dmd-linux.html)
 
+DocBook XML (docbk):
+
+- [xmllint](http://xmlsoft.org/)
+
 Elixir:
 
 - credo (not enabled by default)
@@ -375,6 +379,14 @@ Vue:
 - [eslint_d](https://github.com/mantoni/eslint_d.js)
 - [semistandard](https://github.com/Flet/semistandard)
 - [standard](http://standardjs.com/)
+
+XML:
+
+- [xmllint](http://xmlsoft.org/)
+
+XSLT:
+
+- [xmllint](http://xmlsoft.org/)
 
 Yacc:
 
