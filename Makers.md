@@ -89,7 +89,19 @@ Elm:
 
 Erlang:
 
-- erlc
+- [erlc](http://erlang.org/doc/man/erlc.html) - the maker accepts some options:
+
+    *   `b:neomake_erlang_erlc_rebar3_profile`
+
+        In a Rebar3 project the maker uses the `default` profile for `include`/`ebin` paths by default. If the edited file's name ends in `_SUITE.erl` (for Common Test suites) or the file resides under a `test/` subdirectory of the project's directory, the maker uses the `test` profile. Setting buffer local `neomake_erlang_erlc_rebar3_profile` overrides this default profile selection mechanism.
+
+    *   `b:neomake_erlang_erlc_target_dir` or `g:neomake_erlang_erlc_target_dir`
+
+        If `_build` subdirectory exists in the project's directory, the maker puts build artifacts under `_build/neomake`. Otherwise, it puts the artifacts under a temporary directory which will be removed on exit. Setting a buffer local or global `neomake_erlang_erlc_target_dir` overrides the artifact output directory location.
+
+    *   `b:neomake_erlang_erlc_extra_deps` or `g:neomake_erlang_erlc_extra_deps`
+
+        By default, the maker finds `include` and `ebin` subdirectories of applications and libraries under `_build/{default,test}/lib` and `deps` in the project's directory. Using buffer local or global `neomake_erlang_erlc_extra_deps` it's possible to specify another directory where dependencies might be placed (for example `let g:neomake_erlang_erlc_extra_deps = ['_checkouts']` for [Rebar3's `_checkouts`](https://www.rebar3.org/docs/dependencies#section-checkout-dependencies)). For each dependency the maker figures out the `include` and `ebin` locations and appends them to the set of paths passed to the compiler.
 
 fish:
 
