@@ -361,6 +361,7 @@ TOML:
 TypeScript:
 
 - tsc
+- tslint
 
 Verilog:
 
