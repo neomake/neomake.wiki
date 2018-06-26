@@ -257,7 +257,11 @@ reStructuredText (RST, ReST, reST):
 
 Superset of `Text`.
 
-- sphinx-build (enabled by default if `conf.py` is found)
+- Sphinx (sphinx-build) (enabled by default if `conf.py` is found).
+
+  Uses `sphinx.source_dir` config variable to cache the source dir location,
+  which defaults to the parent directory of where `conf.py` is found (it is
+  looked for in `docs` and `doc` in the buffer's project root).
 - rstlint
 - rstcheck
 
