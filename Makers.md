@@ -337,6 +337,7 @@ Swift:
 
 - [swiftc](https://github.com/apple/swift)
 - [swiftpm](https://github.com/apple/swift-package-manager)
+- [swiftpmtest](https://github.com/apple/swift-package-manager) (Run tests with SwiftPM, off by default, run manually with `:Neomake swiftpmtest`)
 
 TCL:
 
