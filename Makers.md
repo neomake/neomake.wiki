@@ -160,6 +160,7 @@ JavaScript / ECMAScript:
 - [jsxhint](https://github.com/STRML/JSXHint)
 - [semistandard](https://github.com/Flet/semistandard)
 - [standard](http://standardjs.com/)
+- tsc
 - [xo](https://github.com/sindresorhus/xo)
 - [rjsx](https://github.com/felipeochoa/rjsx-mode)
 
