@@ -198,6 +198,7 @@ Markdown:
 - [markdownlint](https://github.com/igorshubovych/markdownlint-cli)
 - [mdl](https://github.com/mivok/markdownlint)
 - [proselint](http://proselint.com)
+- [vale](https://github.com/errata-ai/vale)
 - [write-good](https://github.com/btford/write-good)
 
 Matlab:
