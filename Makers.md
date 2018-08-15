@@ -41,6 +41,11 @@ C++:
 - [cppcheck](http://cppcheck.sourceforge.net/)
 - [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 
+C#:
+- MSC
+- [MSBuild](https://github.com/Microsoft/msbuild) (not enabled by default)  
+    - This maker require the msbuild(executable) to be added in PATH environment variable.
+
 CFEngine 3:
 
 - cf-promises
@@ -51,23 +56,23 @@ Chef (superset of Ruby):
 - [cookstyle](https://docs.chef.io/cookstyle.html)
 - plus all Ruby makers
 
-CUDA:
-
-- nvcc
-
 Coffeescript:
 
 - [coffeelint](http://www.coffeelint.org/)
 
-C#:
-- MSC
-- [MSBuild](https://github.com/Microsoft/msbuild) (not enabled by default)  
-    - This maker require the msbuild(executable) to be added in PATH environment variable.
+Crystal:
+
+- crystal
+- [ameba](https://veelenga.github.io/ameba/)
 
 CSS:
 
 - [csslint](https://github.com/CSSLint/csslint)
 - [stylelint](http://stylelint.io/)
+
+CUDA:
+
+- nvcc
 
 D:
 
