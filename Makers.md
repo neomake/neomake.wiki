@@ -234,6 +234,7 @@ PHP:
 - [PHP CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)
 - [PHP Mess Detector](http://phpmd.org/)
 - [PHP Static Analysis Tool](https://github.com/phpstan/phpstan)
+- [Psalm](https://github.com/vimeo/psalm)
 
 Pug:
 
