@@ -278,8 +278,7 @@ Ruby:
 - mri
 - jruby
 - [rubocop](http://batsov.com/rubocop/)
-- rubocop_rails
-    - RuboCop with additional Rails-specific linters enabled
+  - To turn on [Rails rules](https://rubocop.readthedocs.io/en/latest/cops/#rails) add `Rails: Enabled: true` to your `.rubocop.yml`
 - reek
 - rubylint
 
