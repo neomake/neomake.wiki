@@ -278,7 +278,11 @@ Ruby:
 - mri
 - jruby
 - [rubocop](http://batsov.com/rubocop/)
-  - To turn on [Rails rules](https://rubocop.readthedocs.io/en/latest/cops/#rails) add `Rails: Enabled: true` to your `.rubocop.yml`
+  - To turn on [Rails rules](https://rubocop.readthedocs.io/en/latest/cops/#rails), enable it in your `.rubocop.yml`:
+    ```yaml
+    Rails:
+      Enabled: true
+    ```
 - reek
 - rubylint
 
