@@ -236,6 +236,10 @@ PHP:
 - [PHP Static Analysis Tool](https://github.com/phpstan/phpstan)
 - [Psalm](https://github.com/vimeo/psalm)
 
+Protocol Buffers:
+
+- [prototool](https://github.com/uber/prototool)
+
 Pug:
 
 - [pug-lint](https://github.com/pugjs/pug-lint)
