@@ -20,6 +20,10 @@ Asciidoc:
 - [asciidoc](http://www.methods.co.nz/asciidoc/) (not enabled by default)
 - [asciidoctor](http://asciidoctor.org/)
 
+Beancount:
+
+- [bean-check](http://furius.ca/beancount/)
+
 Bib:
 
 - [bibtex](https://ctan.org/pkg/bibtex) (not enabled by default)
