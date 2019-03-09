@@ -123,6 +123,7 @@ Fortran
 
 Go:
 
+- [golangci-lint](https://github.com/golangci/golangci-lint)
 - [gometalinter](https://github.com/alecthomas/gometalinter)
 
     * Should `gometalinter --install` before use, or `--vendor` flag won't work properly, see https://github.com/alecthomas/gometalinter/issues/467
