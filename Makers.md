@@ -387,6 +387,7 @@ TypeScript:
 
 - tsc
 - tslint
+- eslint (not enabled by default, needs [typescript-eslint](https://github.com/typescript-eslint/typescript-eslint))
 
 Verilog:
 
