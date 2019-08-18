@@ -5,7 +5,7 @@ This list may be out of date, look at
 for all supported makers.
 
 Ansible:
-- [ansible-lint](https://github.com/willthames/ansible-lint), `:set ft=ansible` or use a [plugin to detect ansible filetype](https://github.com/chase/vim-ansible-yaml)
+- [ansible-lint](https://github.com/willthames/ansible-lint), `:set ft=ansible` or use a [plugin to detect ansible filetype](https://github.com/pearofducks/ansible-vim)
 
 API Blueprint:
 
