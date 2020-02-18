@@ -235,7 +235,7 @@ Perl:
 
 PHP:
 
-- [PHP interpreter linting](https://secure.php.net/manual/en/features.commandline.options.php]
+- [PHP interpreter linting](https://secure.php.net/manual/en/features.commandline.options.php)
 - [PHP CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer)
 - [PHP Mess Detector](http://phpmd.org/)
 - [PHP Static Analysis Tool](https://github.com/phpstan/phpstan)
