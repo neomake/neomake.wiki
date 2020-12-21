@@ -60,6 +60,10 @@ Chef (superset of Ruby):
 - [cookstyle](https://docs.chef.io/cookstyle.html)
 - plus all Ruby makers
 
+Clojure:
+
+- [clj-kondo](https://github.com/borkdude/clj-kondo)
+
 Coffeescript:
 
 - [coffeelint](http://www.coffeelint.org/)
